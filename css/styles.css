@@ -1,0 +1,19 @@
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.table th {
+    background-color: #f8f9fa;
+    color: #495057;
+}
+
+/* Clases de utilidad para control de flujo visual */
+.d-none {
+    display: none !important;
+}
